@@ -1,0 +1,2 @@
+#define SCL        PAout(0) 
+#define SDA        PAout(1) 
